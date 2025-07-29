@@ -13,12 +13,15 @@ Welcome to Zuno! Follow these steps to get started and unlock your smart academi
    - Email address
    - Password
 4. Click **Create Account**
+<img width="1512" height="822" alt="image" src="https://github.com/user-attachments/assets/984f7f97-ffff-40db-9ec6-3a10b40f408d" />
 
 ✅ After signing up, you'll be automatically redirected to the **Connect page**.
 
 ---
 
 ## 🔗 Step 2: Connect Your Canvas and Google Accounts
+
+<img width="1512" height="824" alt="image" src="https://github.com/user-attachments/assets/99e12246-7acf-4e41-80ff-b8b57d96e6d7" />
 
 ### 🏫 Connect Canvas (Manual Setup)
 
@@ -40,6 +43,8 @@ On the **Canvas Connect** page:
    - Paste the access token
    - Click **Connect Canvas**
 
+<img width="1512" height="821" alt="image" src="https://github.com/user-attachments/assets/fc041de4-5f2c-4940-9926-426a6d4338d1" />
+
 📥 Zuno will begin syncing your courses, assignments, discussions, and calendar feed.
 
 ---
@@ -59,6 +64,9 @@ On the **Canvas Connect** page:
 - **Calendar**: See lectures and study blocks
 - **Notes**: Take and organize class-specific notes
 - **Analytics**: Monitor Zuno Score and completion rates
+
+<img width="1512" height="821" alt="image" src="https://github.com/user-attachments/assets/d1410b6d-6233-401b-b840-29af81cac151" />
+
 
 ---
 
